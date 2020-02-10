@@ -20,7 +20,7 @@ There are three primary classes of weapons on capital ships: Lances, Macrocannon
 - Once the projectiles are loaded, the Fire button becomes active.
 - Some weapons have a turret that can rotate - this is controlled by a slider to the right of that weapon button.
 - Once a weapon is loaded, an indicator will appear showing the path of that weapon.
-# Auspex
+# Auspex (Science)
 The auspex officer is responsible for detection and analysis of all objects near the voidship. They have access to a long-range auspex, and can actively scan objects to receive more information about them.
 ## Auspex Controls
 - The Auspex officer selects a target by clicking on it in the main radar screen. Any information about that target is then shown on the right-hand side of the screen.
